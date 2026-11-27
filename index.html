@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scene">
+    <main class="deck" id="deck" aria-label="Birthday card, page 1 of 4">
+
+      <!-- 01 · cover -->
+      <section class="sheet sheet--cover">
+        <span class="cover-wash" aria-hidden="true"></span>
+        <span class="cover-frame" aria-hidden="true"></span>
+        <svg class="cover-confetti" viewBox="0 0 325 428" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g fill="#a32b22" opacity="0.42">
+            <circle cx="26" cy="58" r="2.1" />
+            <circle cx="300" cy="196" r="1.9" />
+            <circle cx="40" cy="332" r="1.7" />
+            <circle cx="268" cy="396" r="2.3" />
+            <circle cx="96" cy="366" r="1.6" />
+            <circle cx="214" cy="404" r="1.7" />
+          </g>
+          <g fill="#b07b34" opacity="0.55">
+            <circle cx="302" cy="118" r="1.5" />
+            <circle cx="20" cy="196" r="1.4" />
+            <circle cx="244" cy="30" r="1.6" />
+            <circle cx="116" cy="414" r="1.5" />
+            <circle cx="176" cy="380" r="1.4" />
+            <circle cx="58" cy="404" r="1.5" />
+          </g>
+          <g fill="#a32b22" opacity="0.5">
+            <path d="M0-6C.7-1.4 1.4-.7 6 0 1.4.7.7 1.4 0 6-.7 1.4-1.4.7-6 0-1.4-.7-.7-1.4 0-6Z" transform="translate(296 158) scale(.9)" />
+            <path d="M0-6C.7-1.4 1.4-.7 6 0 1.4.7.7 1.4 0 6-.7 1.4-1.4.7-6 0-1.4-.7-.7-1.4 0-6Z" transform="translate(24 258) scale(.62)" />
+            <path d="M0-6C.7-1.4 1.4-.7 6 0 1.4.7.7 1.4 0 6-.7 1.4-1.4.7-6 0-1.4-.7-.7-1.4 0-6Z" transform="translate(306 320) scale(.72)" />
+            <path d="M0-6C.7-1.4 1.4-.7 6 0 1.4.7.7 1.4 0 6-.7 1.4-1.4.7-6 0-1.4-.7-.7-1.4 0-6Z" transform="translate(160 168) scale(.45)" />
+          </g>
+          <g fill="#b07b34" opacity="0.62">
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(84 388) rotate(-26)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(232 384) rotate(18)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(310 250) rotate(64)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(18 148) rotate(-52)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(136 396) rotate(34)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(252 414) rotate(-14)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(46 362) rotate(48)" />
+          </g>
+          <g fill="#a32b22" opacity="0.55">
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(196 368) rotate(-38)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(72 414) rotate(22)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(292 382) rotate(-62)" />
+            <rect x="-4.5" y="-1.2" width="9" height="2.4" rx="1.2" transform="translate(24 288) rotate(16)" />
+          </g>
+          <g fill="none" stroke="#a32b22" stroke-width="1.4" stroke-linecap="round" opacity="0.42">
+            <path d="M286 352c6-4 12-4 18 0" />
+            <path d="M28 108c5-3 10-3 15 0" />
+            <path d="M104 340c5-3 10-3 15 0" />
+            <path d="M236 344c5-3 10-3 15 0" />
+          </g>
+        </svg>
+        <header class="sheet-head">
+          <span class="pagenum">01</span>
+        </header>
+        <div class="sheet-body sheet-body--cover">
+          <div class="cover-top">
+            <div class="cover-title">
+              <h1 class="display">Happy<br /><em>Birthday</em></h1>
+              <svg class="scribble" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M3 9.5C52 3.5 104 11.5 156 6.5c46-4.4 92 5 141 1" />
+              </svg>
+            </div>
+            <img class="cover-character" src="assets/character.webp" alt="A chibi character in a golden crown and long coat, sitting on a throne holding a shovel" />
+          </div>
+          <div class="cake-3d" id="cake-3d" role="img" aria-label="A two-tier birthday cake with piped marshmallow frosting and one lit candle in the centre, turning slowly">
+            <canvas class="cake-canvas" id="cake-canvas"></canvas>
+            <img class="cake-fallback" src="assets/cake.webp" alt="" aria-hidden="true" />
+          </div>
+        </div>
+        <footer class="sheet-foot">
+          <span class="hint">tap the page</span>
+          <span class="hair"></span>
+        </footer>
+      </section>
+
+      <!-- 02 · the letter -->
+      <section class="sheet">
+        <figure class="hero-fade">
+          <img src="assets/builder-hero.webp" alt="A grinning manga character with long brown hair, giving the viewer a thumbs up" />
+        </figure>
+        <header class="sheet-head">
+          <span class="pagenum">02</span>
+        </header>
+        <div class="sheet-body">
+          <h2>Happy birthday, our Master Builder!</h2>
+          <p>We wish you a long, healthy life. Take good care of yourself, and may you always stay safe and well.</p>
+          <p class="sign">— sincerely, riv</p>
+        </div>
+      </section>
+
+      <!-- 03 · the picnic -->
+      <section class="sheet sheet--art">
+        <img class="sheet-art" src="assets/picnic.webp" alt="A chibi crowd of characters picnicking under a big tree, with a birthday cake, pizza and sandwiches spread on a checked blanket" />
+      </section>
+
+      <!-- 04 · the photo -->
+      <section class="sheet sheet--photo">
+        <div class="photo">
+          <img src="assets/laugh.webp" alt="A grinning manga character in a black suit, surrounded by a wall of wildly laughing faces" />
+        </div>
+        <div class="photo-caption">
+          <img class="logo" src="assets/logo.webp" alt="The Greatest CoD Builder" />
+        </div>
+      </section>
+
+    </main>
+
+    <div class="controls">
+      <button class="arrow" type="button" data-dir="-1" aria-label="Previous page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+      <div class="pips" id="pips" aria-hidden="true"></div>
+      <button class="arrow" type="button" data-dir="1" aria-label="Next page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script type="module" src="assets/cake3d.js"></script>
+</body>
+</html>
